@@ -19,7 +19,12 @@ const allowedOrigins = [
     'https://watchlab.in',
     'https://www.watchlab.in',
     'http://localhost:5173',
-    'http://localhost:5174'
+    'http://localhost:5174',
+    "https://demo.admin.thiqafagency.com/",
+    "https://demo.thiqafagency.com/",
+    "https://www.demo.admin.thiqafagency.com/",
+    "http://www.demo.thiqafagency.com/",
+    
 ];
 
 
