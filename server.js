@@ -24,6 +24,7 @@ const allowedOrigins = [
     "https://demo.thiqafagency.com/",
     "https://www.demo.admin.thiqafagency.com/",
     "http://www.demo.thiqafagency.com/",
+    "https://demo.admin.thiqafagency.com"
     
 ];
 
